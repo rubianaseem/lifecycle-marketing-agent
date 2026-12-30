@@ -14,7 +14,7 @@ Lifecycle programmes break in the gaps between tools. The nurture workflow doesn
 > "The default Lifecycle stage property can only be moved forward by HubSpot tools (e.g., import, form submission, API, Salesforce integration, and workflows)."
 > [HubSpot, Use contact and company lifecycle stages](https://knowledge.hubspot.com/records/use-lifecycle-stages)
 
-I've built product activation and signal-triggered routing in production at Speechmatics and Six & Flow. Picking the play is the easy part. Knowing who must not get it is the hard part. My [lifecycle-stage-audit-agent](https://github.com/rubianaseem/lifecycle-stage-audit-agent) fixes the stage property. This repo decides what happens next.
+I've built product activation and signal-triggered routing in production, including at Six & Flow. Picking the play is the easy part. Knowing who must not get it is the hard part. My [lifecycle-stage-audit-agent](https://github.com/rubianaseem/lifecycle-stage-audit-agent) fixes the stage property. This repo decides what happens next.
 
 ## What it does
 
